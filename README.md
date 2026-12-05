@@ -6,7 +6,9 @@ Hardware security key are mostly used for 2fa and passkeys.
 
 Passkeys are resistant to phishing attacks, because it only works on the correct domain. Fake websites cannot be used to steal you login session.
 
-!Important: Synced Passkeys (through password manager browser extensions) might be vulnerable (DEF CON 33)   
+!Important: Synced Passkeys (through password managers) might be vulnerable (DEF CON 33)  
+1. Cross-site scripting (XSS)
+2. malicious browser extensions
 
 ## Yubikey
 
