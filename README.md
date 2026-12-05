@@ -1,6 +1,12 @@
-# Security keys
+# Security
 
-Mostly used for 2fa and passkeys.
+Hardware security key are mostly used for 2fa and passkeys.  
+
+## Passkeys vs. Passwords
+
+Passkeys are resistant to phishing attacks, because it only works on the correct domain. Fake websites cannot be used to steal you login session.
+
+!Important: Synced Passkeys (through password manager browser extensions) might be vulnerable (DEF CON 33)   
 
 ## Yubikey
 
@@ -8,3 +14,5 @@ Management of existing keys via the [Yubico Authenticator](https://www.yubico.co
 
 Usage is protected by a PIN, which can only be tried 8 times in a row before the Yubikey is blocked and need to be resetted.  
 This will delete every secret on the key.
+
+
