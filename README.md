@@ -20,7 +20,7 @@ This will delete every secret on the key.
 ## Banking
 
 - Configure an online banking limit
-- If possible buy via invoice to avoid giving out your banking details
+- If possible buy via invoice to avoid giving out your banking details (especially on services without 2fa)
 
 ## Services
 
@@ -45,3 +45,9 @@ This will delete every secret on the key.
 
 Add 2FA via authenticator app (NOT sms)
 Check "Keep my email addresses private"
+
+### Saturn / MediaMarkt
+
+- does not allow passkeys or 2fa
+
+> Do not enter any banking details here!
