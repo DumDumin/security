@@ -38,3 +38,10 @@ This will delete every secret on the key.
 > passkey usage ask for user authentication (PIN/vault browser extension unlocked)
 
 > to access account section a code via email is needed
+
+### GitHub
+
+- does not allow to delete your password
+
+Add 2FA via authenticator app (NOT sms)
+Check "Keep my email addresses private"
