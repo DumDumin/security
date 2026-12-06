@@ -21,6 +21,7 @@ This will delete every secret on the key.
 
 - Configure an online banking limit
 - If possible buy via invoice to avoid giving out your banking details (especially on services without 2fa)
+  - Services like Klarna, Amazon Pay or PayPal allow payment via invoice (30 days) and a widely accepted
 
 ## Services
 
