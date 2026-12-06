@@ -24,6 +24,12 @@ This will delete every secret on the key.
 
 ## Services
 
+### EU based banks
+
+- 2fa must be done via a device with a screen (app or chipTAN)
+
+> no synced or hardware keys allowed by law
+
 ### Amazon
 
 - allows to delete your password and phone number in favor for passkeys
