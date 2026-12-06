@@ -29,4 +29,6 @@ This will delete every secret on the key.
 - allows to delete your password and phone number in favor for passkeys
 - allows payment via invoice
 
+> passkey usage ask for user authentication (PIN/vault browser extension unlocked)
+
 > to access account section a code via email is needed
