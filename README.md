@@ -21,3 +21,12 @@ This will delete every secret on the key.
 
 - Configure an online banking limit
 - If possible buy via invoice to avoid giving out your banking details
+
+## Services
+
+### Amazon
+
+- allows to delete your password and phone number in favor for passkeys
+- allows payment via invoice
+
+> to access account section a code via email is needed
