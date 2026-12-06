@@ -17,4 +17,6 @@ Management of existing keys via the [Yubico Authenticator](https://www.yubico.co
 Usage is protected by a PIN, which can only be tried 8 times in a row before the Yubikey is blocked and need to be resetted.  
 This will delete every secret on the key.
 
+## Banking
 
+- Configure an online banking limit
