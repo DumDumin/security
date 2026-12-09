@@ -23,6 +23,10 @@ This will delete every secret on the key.
 - If possible buy via invoice to avoid giving out your banking details and easier refund process
   - Services like Klarna, Amazon Pay or PayPal allow payment via invoice (30 days) and are widely accepted
 
+## Smartphone
+
+- [Flash official firmware](https://flash.android.com/welcome) after buying and before using for any relevant services 
+
 ## Services
 
 ### EU based banks
