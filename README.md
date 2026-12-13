@@ -32,6 +32,9 @@ This will delete every secret on the key.
 ### EU based banks
 
 - 2fa must be done via a device with a screen (app or chipTAN)
+  - Registration of push tan app via online banking login
+    - 2fa via sms+e-identity
+    - 2fa per letter (qr code)
 
 > no synced or hardware keys allowed by law
 
