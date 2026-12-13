@@ -38,6 +38,13 @@ This will delete every secret on the key.
 
 > no synced or hardware keys allowed by law
 
+### Constar (telecommuniation)
+
+- login via phone number + password
+  - 2fa via sms
+ 
+> Passkey available (could not use other than google..)
+
 ### Amazon
 
 - allows to delete your password and phone number in favor for passkeys
