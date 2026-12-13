@@ -44,6 +44,19 @@ This will delete every secret on the key.
 
 > to access account section a code via email is needed
 
+### Steam
+
+13.12.2026
+
+- sign in via steam guard app (scan QR code with the steam app)
+- sign in via username+password
+  - 2fa via steam guard app
+  - 2fa via steam guard code
+  - 2fa via recovery code
+  - no steam guard app -> email(/sms)
+ 
+> You can remove your phone number!
+
 ### GitHub
 
 - does not allow to delete your password
@@ -56,3 +69,28 @@ Check "Keep my email addresses private"
 - does not allow passkeys or 2fa
 
 > Do not enter any banking details here!
+
+### Cambio
+
+13.12.2026
+
+- login via username+password
+- 2fa via sms
+
+### Barmer
+
+13.12.2026
+
+- With e-identity (Personalausweis)
+
+### Kleinanzeigen
+
+13.12.2026
+
+- Login via email+password
+  - 2fa via verified device (app)
+  - 2fa via email
+  - 2fa via sms
+- Passkey registration only via web site??
+
+> Do not add any banking information
