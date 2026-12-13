@@ -94,3 +94,9 @@ Check "Keep my email addresses private"
 - Passkey registration only via web site??
 
 > Do not add any banking information
+
+### Spotify (family account user)
+
+13.12.2026
+
+- Login via email + code as email
