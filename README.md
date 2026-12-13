@@ -40,6 +40,14 @@ This will delete every secret on the key.
 
 > no synced or hardware keys allowed by law
 
+### PayPal
+
+- login via email+password
+  - 2fa via authenticator
+
+> passkey available
+> Activate 2fa via authenticator to disable sms as 2fa !!!
+
 ### Constar (telecommuniation)
 
 13.12.2026
