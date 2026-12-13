@@ -29,6 +29,17 @@ This will delete every secret on the key.
 
 ## Services
 
+### Proton (mail, drive, pass, ..)
+
+13.12.2026
+
+- email/username + password
+  - 2fa via authenticator
+  - 2fa via hardware key
+- account recovery
+  - sms and email (only to recover account, not encrypted data)
+  - recovery phrase
+
 ### EU based banks
 
 13.12.2026
