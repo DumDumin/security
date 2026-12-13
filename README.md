@@ -110,3 +110,12 @@ Check "Keep my email addresses private"
 13.12.2026
 
 - Login via email + code as email
+
+### DB Navigator
+
+- Login via email+password
+  - 2fa is possible (sms, authenticator app)
+  - passkey is possible
+  - backup codes are available
+ 
+> use 2fa if any payment information are set, because password cannot be deleted
