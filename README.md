@@ -119,3 +119,14 @@ Check "Keep my email addresses private"
   - backup codes are available
  
 > use 2fa if any payment information are set, because password cannot be deleted
+
+### Booking
+
+13.12.2026
+
+- Login via email+password
+  - 2fa via authenticator
+  - passkey available
+ 
+> phone can be used to recover account, which is public for your hosts!
+> You can delete your phone number
