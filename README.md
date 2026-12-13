@@ -31,6 +31,8 @@ This will delete every secret on the key.
 
 ### EU based banks
 
+13.12.2026
+
 - 2fa must be done via a device with a screen (app or chipTAN)
   - Registration of push tan app via online banking login
     - 2fa via sms+e-identity
@@ -40,10 +42,13 @@ This will delete every secret on the key.
 
 ### Constar (telecommuniation)
 
+13.12.2026
+
 - login via phone number + password
   - 2fa via sms
  
-> Passkey available (could not use other than google..)
+> Passkey available on first login per device?? (could not use other than google..)
+> WTF is this shit?
 
 ### Amazon
 
