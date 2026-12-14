@@ -154,3 +154,11 @@ Check "Keep my email addresses private"
  
 > phone can be used to recover account, which is public for your hosts!
 > You can delete your phone number
+
+## Backups
+
+### Signal
+
+- local backup with recovery code to decrypt the backup
+
+> Can also be used to migrate from a phone without a working camera
